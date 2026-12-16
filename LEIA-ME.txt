@@ -1,1 +1,0 @@
-Abra index.html no navegador. Todas as 60 questões aparecem no próprio site, sem abrir o PDF. O gabarito oficial após recursos está integrado e só é mostrado após finalizar.
